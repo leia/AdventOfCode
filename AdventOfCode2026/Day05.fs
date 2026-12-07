@@ -77,4 +77,36 @@ let firstPart (input: string seq) =
         |> Seq.sum      
     res
 
-let secondPart (input: string seq) = ()
+let pressSafely (fn: int -> int)  (x: int) =
+    let res = fn x
+    if res < 10000 then res
+    else x
+    
+let oneRound (buttons: (int -> int) array) (numbers: Set<int>) =
+    let newNumbers =
+        // press every button on every number
+        buttons
+        |> Array.collect(fun button ->
+            numbers
+            |> Set.map(fun n -> button n)
+            |> Set.toArray
+        )
+        |> Set.ofArray        
+    Set.union numbers newNumbers
+    
+let rec allReachable (buttons: (int -> int) array) (numbers: Set<int>) =
+    let next = oneRound buttons numbers
+    let stopLoop = (Set.difference next numbers) |> Set.isEmpty 
+    
+    if stopLoop then numbers
+    else allReachable buttons next
+
+let secondPart (input: string seq) =
+    let buttons =
+        processInput input
+        |> Array.map pressSafely
+    let res =
+        allReachable buttons (Set.ofList [0])
+        |> Set.toArray
+        |> Array.sum
+    res
