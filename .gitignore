@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+TestResults/
+
+# IDEs (Rider, Visual Studio, VS Code / Ionide)
+.idea/
+.vs/
+.vscode/
+.ionide/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# F# tooling
+.fake/
+paket-files/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Puzzle inputs
+# Advent of Code asks people not to publish their puzzle inputs or puzzle text
+# (which includes the examples). If your repo is private, you can delete this block.
+**/input/
+**/testInput/
+AdventOfCode2021/[Ii]nput*

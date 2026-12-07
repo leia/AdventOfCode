@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <OutputType>Exe</OutputType>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Content Include="input\day01.txt" />
+        <Content Include="input\day02.txt" />
+        <Content Include="input\day03.txt" />
+        <Content Include="input\day04.txt" />
+        <Content Include="input\day05.txt" />
+        <Content Include="input\day06.txt" />
+        <Content Include="input\day07.txt" />
+        <Content Include="input\day08.txt" />
+        <Content Include="input\day09.txt" />
+        <Content Include="input\day10.txt" />
+        <Content Include="input\day11.txt" />
+        <Content Include="input\day12.txt" />
+        <Content Include="testInput\day01.txt" />
+        <Content Include="testInput\day02.txt" />
+        <Content Include="testInput\day03.txt" />
+        <Content Include="testInput\day04.txt" />
+        <Content Include="testInput\day05.txt" />
+        <Content Include="testInput\day06.txt" />
+        <Content Include="testInput\day07.txt" />
+        <Content Include="testInput\day08.txt" />
+        <Content Include="testInput\day09.txt" />
+        <Content Include="testInput\day10.txt" />
+        <Content Include="testInput\day11.txt" />
+        <Content Include="testInput\day12.txt" />
+        <Compile Include="Day01.fs" />
+        <Compile Include="Day02.fs" />
+        <Compile Include="Day03.fs" />
+        <Compile Include="Day04.fs" />
+        <Compile Include="Day05.fs" />
+        <Compile Include="Day06.fs" />
+        <Compile Include="Day07.fs" />
+        <Compile Include="Day08.fs" />
+        <Compile Include="Day09.fs" />
+        <Compile Include="Day10.fs" />
+        <Compile Include="Day11.fs" />
+        <Compile Include="Day12.fs" />
+        <Compile Include="Program.fs" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Helpers\Helpers.fsproj" />
+    </ItemGroup>
+
+</Project>

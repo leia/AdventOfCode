@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="Twelfth.fs" />
+        <Compile Include="Eighth.fs" />
+        <Compile Include="Eleventh.fs" />
+        <Compile Include="Fifteenth.fs" />
+        <Compile Include="Fifth.fs" />
+        <Compile Include="First.fs" />
+        <Compile Include="Fourteenth.fs" />
+        <Compile Include="Fourth.fs" />
+        <Content Include="input1" />
+        <Content Include="input2" />
+        <Content Include="input3" />
+        <Content Include="input4" />
+        <Content Include="Input5" />
+        <Content Include="input6" />
+        <Content Include="input7" />
+        <Content Include="input8" />
+        <Content Include="input9" />
+        <Content Include="input10" />
+        <Content Include="input11" />
+        <Content Include="input12" />
+        <Content Include="input13" />
+        <Content Include="input14" />
+        <Content Include="input15" />
+        <Compile Include="Ninth.fs" />
+        <Compile Include="Second.fs" />
+        <Compile Include="Seventh.fs" />
+        <Compile Include="Sixth.fs" />
+        <Compile Include="Tenth.fs" />
+        <Compile Include="Third.fs" />
+        <Compile Include="Thirteenth.fs" />
+        <Compile Include="Program.fs" />
+    </ItemGroup>
+
+</Project>
